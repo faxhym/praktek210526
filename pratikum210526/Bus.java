@@ -1,0 +1,38 @@
+/*
+ * Nama: Aryaeko Fathan Maryel
+ * Nim : 2501082016
+ */
+package pratikum210526;
+
+/**
+ *
+ * @author LENOVO
+ */
+public class Bus extends Kendaraan {
+
+    private int hari;
+    private double biayaRental;
+
+    public Bus(String noPolisi,int hari){
+
+        super(noPolisi);
+
+        this.hari = hari;
+        biayaRental = 1000000;
+    }
+
+    @Override
+    public void hitungBiayaRental(){
+
+        double total =
+                biayaRental *
+                hari;
+
+        System.out.println("\n=== Rental Bus ===");
+        System.out.println("No Polisi : " + noPolisi);
+        System.out.println("Lama Rental : "+ hari + " hari");
+        System.out.println("Total : Rp"  + total);
+
+    }
+
+}

@@ -1,0 +1,46 @@
+/*
+ * Nama: Aryaeko Fathan Maryel
+ * Nim : 2501082016
+ */
+package pratikum210526;
+
+/**
+ *
+ * @author LENOVO
+ */
+public class PembayaranKredit extends Pembayaran{
+    private String noKartu;
+    private String namaKartu;
+
+    public PembayaranKredit(String noKartu, String namaKartu, double jumlahBayar, String idTransaksi) {
+        super(jumlahBayar, idTransaksi);
+        this.noKartu = noKartu;
+        this.namaKartu = namaKartu;
+    }
+
+    public String getNoKartu() {
+        return noKartu;
+    }
+
+    public void setNoKartu(String noKartu) {
+        this.noKartu = noKartu;
+    }
+
+    public String getNamaKartu() {
+        return namaKartu;
+    }
+
+    public void setNamaKartu(String namaKartu) {
+        this.namaKartu = namaKartu;
+    }
+
+    @Override
+    public void prosesPembayaran(){
+    System.out.println("proses pembayaran melalui kartu kredit");
+    System.out.println("Nama kartu: "+namaKartu);
+    System.out.println("No Kartu: "+noKartu);
+    System.out.println("Id Transaksi: "+idTransaksi);
+    System.out.println("Jumlah Bayar:Rp. "+jumlahBayar);
+}    
+       
+}
